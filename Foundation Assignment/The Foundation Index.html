@@ -1,0 +1,75 @@
+<!-- Kirby Potter, March 15th, 2026 -->
+<!-- Comments included are based on the video tutorial in the CSC102 Foundation Canvas assignment -->
+<!DOCTYPE html>
+<!-- DOCTYPE tells the browser what kind of page this is (HTML) -->
+<html lang="en">
+<!-- html lang indicates this page is in English -->
+
+<head>
+<!-- head includes info for the browser and search engine -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSC102 Home Page</title>
+    <!-- add link to css file Index CSS.css -->
+     <link rel="stylesheet" href="Index CSS.css">
+    <!--connects the current HTML file to Index.js-->
+     <script src = "Index.js"></script>
+</head>
+
+<body>
+<!-- body includes texts and images we want to show to the user -->
+
+        <header><h1>Welcome to Kirby's CSC102 Page!</h1></header>
+    <!-- This is the text shown at the very top of the page in large font, now within a header tag -->
+
+     <nav>
+
+        <h2> Move Kirby to Reveal Some Cool Links! </h2>
+        <!--I was messing around with placement and realized Kirby is blocking the links, instead of fixing it I thought it could be a cool little design decision-->
+            <button onclick = "startInterval()" id = "startMove">Move</button>
+             <!--this makes Kirby.png begin moving across the screen, a button (Move) can be clicked to make the movement start-->
+            <br>
+            <button onclick = "stopInterval()" id = "stopMove">Pause</button>
+            <!--this button (Pause) makes Kirby stop moving once it is clicked-->
+            <img src ="Kirby.png" id = "Kirby" style = "position:absolute; left: 10px; top: 300px;  width: 200px;"/>
+            <!--I had to use an image resizer on this image because it was HUGE, he took up the entire screen (it was pretty funny looking)
+            For the initial start position pre-animation, I moved Kirby even more to the left and down to block the links (10px and 300px, respectively)-->
+            <div id = "msg"></div>
+            <!--"msg" shows Kirby's coordinates while he is moving across the screen-->
+
+        <h3>
+            <a href="The Foundation Boards.html">Boards</a>
+            <br>
+            <a href="The Foundation Index.html">Home</a>
+            <br>
+            <a href="https://www.uat.edu/student-life">Check Out UAT Clubs!</a>
+            <br>
+            <a href="https://www.uat.edu/media/UAT_Catalog_2026_V1_1.pdf">UAT Catalog</a>
+            <!--Cool links to Boards page, Index page, UAT site-->
+        </h3>
+
+     </nav>
+     <!-- Navigation tags include the hypertext to navigate to different pages -->
+
+    <p>
+    <!-- p is paragraph tag, will include a silly Kirby meme as seen below -->
+        <img id="KirbMeme" src="KirbMeme.jpg">
+        <!-- img is the image tag -->
+    </p>
+
+    <footer>
+        Kirby Potter
+        <br>
+        University of Advancing Technology
+        <br>
+        2625 W Baseline Rd
+        <br>
+        Tempe, AZ 85283
+        <br>
+        UAT's Mission is to educate students in advancing technology who innovate for our future.
+        <!-- This is the footer that will display at the very bottom of the page. I added UAT's Mission as the "anything else helpful or interesting" -->
+    </footer>
+
+</body>
+
+</html>

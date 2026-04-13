@@ -1,0 +1,80 @@
+/* 
+declaration block::after
+selector{
+    property: value;
+    property2: value;
+ }
+ */
+
+ body{
+    /*background-image: linear-gradient(#d45c5c, rgb(87,69,69));*/
+    background-image: url(quantum-data-wave.jpg);
+    background-size: cover;
+    color: ghostwhite;
+}
+/* body section modifies background and text color, I saved my previous linear gradient to a comment, then found a cool image and resized it with "cover" (thanks to my bestie Google)*/
+
+ nav{
+    height: 600px;
+    width: 200px;
+    float: left;
+    padding: 5px;
+    line-height: 30px;
+ }
+
+#KirbMeme{
+    display: block;
+    margin-right: 800px;
+    margin-left: 1000px;
+}
+
+#UAT{
+    display: block;
+    margin-right: 800px;
+    margin-left: 800px;
+}
+/*Modified the margins until I was satisfied with the alignment. */
+
+
+ ol{
+   text-align: left;
+   margin-left: 550px;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ /* I needed this to be a little more centered on the Boards page, it was bothering me when it was all the way to the left.*/
+
+h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ /*I changed the alignment and font of my h1 title.*/
+
+h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ /*I also included an h2 subtitle indicating my major so I wanted to match the alignment and font style of this to the h1 title.*/
+
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    color:ghostwhite;
+ }
+ /*Used h3 instead since I already used h2 for my subtitle. */
+
+ header{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:larger
+ }
+ /*ensures consistent font, wanted my text to be larger but not sure I really needed this since my header is h1*/
+
+ footer{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:smaller;
+    padding: 5px;
+    margin-left: 900px;
+    margin-right: 900px;
+ }
+ /*consistency in the footer*/
